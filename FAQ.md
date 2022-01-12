@@ -12,5 +12,6 @@ HMCCosmetics has an option to allow dyable cosmetics. To do this, you should add
 ```
 
 You can customize the dye menu in the `dye-menu.yml` file.
-> Please note that this option only works with specific item types, right now those are `POTION` and `LEATHER_ARMOR`. `LEATHER_HORSE_ARMOR` is not currently supported.
+
+> Please note that this option only works with items that can be dyed. Commonly used items are `LEATHER_HORSE_ARMOR` and `POTION`.
 
