@@ -1,11 +1,11 @@
 ## main.yml
 
 ```yaml
-title: "<#3066BE>Cosmetics Menu" # GUI Title
-rows: 3 # Rows in the GUI 
+title: "<white>" # GUI Title
+rows: 5 # Rows in the GUI 
 items:
-  10: # GUI Slot number
-    material: LEATHER_HORSE_ARMOR
+  1: # GUI Slot number
+    material: LEATHER_HORSE_ARMOR # Also supports Oraxen items! Format: "oraxen:item_name"
     name: "<rainbow>Colorful Hat</rainbow>"
     lore: # Lore displayed when the player owns the item
       - ""
@@ -14,18 +14,20 @@ items:
     locked-lore: # Lore displayed when the player does not have the correct permission.
       - "<red>You do not own this item!"
     amount: 1
-    model-data: 1 # CustomModelData Number
+    model-data: 2 # CustomModelData Number
     type: HAT
     dyeable: true # Enables dyeable item feature
     color: # Sets default color for item. Uses RGB format.
       red: 5
       green: 230
       blue: 100
-    open-menu: dye-menu # Automatically open the dye menu when applying this cosmetic
+    action: # See how the action system works on the wiki
+      any:
+        open-menu: dye-menu
     permission: "cosmetics.colorful_hat" # Can be anything you want.
     id: colorful_hat # Internal identifier. Can be anything you want.
-  11:
-    material: LEATHER_CHESTPLATE
+  2:
+    material: PAPER
     name: "<blue>Backpack"
     lore:
       - ""
@@ -34,12 +36,62 @@ items:
     locked-lore:
       - "<red>You do not own this item!"
     amount: 1
-    model-data: 1
+    model-data: 4
     type: BACKPACK
     permission: ""
-    id: leather_backpack
-
-
+    id: backpack
+  3:
+    material: PAPER
+    name: "<blue>Lantern Cosmetic"
+    lore:
+      - ""
+      - "<gray>Enabled: <#6D9DC5>%enabled%"
+      - "<gray>Allowed: <#6D9DC5>%allowed%"
+    locked-lore:
+      - "<red>You do not own this item!"
+    amount: 1
+    model-data: 5
+    type: OFF_HAND
+    permission: ""
+    id: lantern_cosmetic
+  4:
+    material: PAPER
+    name: "<blue>Baseball Hat"
+    lore:
+      - ""
+      - "<gray>Enabled: <#6D9DC5>%enabled%"
+      - "<gray>Allowed: <#6D9DC5>%allowed%"
+    locked-lore:
+      - "<red>You do not own this item!"
+    amount: 1
+    model-data: 6
+    type: HAT
+    permission: ""
+    id: baseball_hat
+  37:
+    material: PAPER
+    name: "<#40B7D6>Previous Page"
+    amount: 1
+    model-data: 1
+    action:
+      any:
+        open-menu: menu-2
+  40:
+    material: PAPER
+    name: "<rainbow>Customization Menu</rainbow>"
+    amount: 1
+    model-data: 3
+    action:
+      any:
+        open-menu: dye-menu
+  43:
+    material: PAPER
+    name: "<#40B7D6>Next Page"
+    amount: 1
+    model-data: 2
+    action:
+      any:
+        open-menu: menu-2
 ```
 
 ## Multiple Pages
