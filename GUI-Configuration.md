@@ -108,5 +108,33 @@ You can create a button to open the next page with the `open-menu: <menu_name>` 
     name: "<#F7DCFA>Next Page"
     amount: 1
     model-data: 1
-    open-menu: menu-2
+    action:
+      any:
+        open-menu: dye-menu
+```
+
+## Action System
+
+The action system allows you to define different events for different click types. The current options are `LEFT`, `MIDDLE`, `RIGHT`, and `ANY`.
+
+### Current Actions
+
+```yaml
+        open-menu: <MENU> # Open the specified menu
+```
+
+```yaml
+        sound: # Play a sound
+            name: "minecraft:block.chain.break"
+            volume: 1.0
+            pitch: 1.0
+            category: "BLOCKS"
+```
+
+### Example
+
+```yaml
+    action:
+      any:
+        open-menu: dye-menu 
 ```
