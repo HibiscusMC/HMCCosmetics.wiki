@@ -47,4 +47,6 @@ The action system allows you to define different events for different click type
             volume: 1.0
             pitch: 1.0
             category: "BLOCKS"
+      right:
+            send-message: "<red>Test message"
 ```
