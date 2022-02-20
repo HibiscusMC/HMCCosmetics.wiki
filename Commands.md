@@ -10,3 +10,7 @@
 
 `/cosmetics dye <TYPE> <#HEX>` - (hmccosmetics.cmd.dye) - Dye a cosmetic. HEX Code is optional, without it, it will open the dye menu.
 
+`/cosmetics hide` - Hides the currently used backpack only for the player wearing it. Other players will still be able to see it!
+
+`/cosmetics npc apply <npc_id> <cosmetic_type> <cosmetic_id>` - (hmccosmetics.cmd.set) - Add a cosmetic to a NPC
+
