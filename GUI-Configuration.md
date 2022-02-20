@@ -35,6 +35,13 @@ The action system allows you to define different events for different click type
             category: "BLOCKS"
 ```
 
+```yaml
+        remove-cosmetics: # Remove cosmetics currently applied to the player
+          - BOOTS
+          - CHEST_PLATE
+          - HAT
+```
+
 ### Example
 
 ```yaml
