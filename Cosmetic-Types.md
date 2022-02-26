@@ -13,7 +13,6 @@ HMCCosmetics has two types of cosmetics: `HAT`, and `BACKPACK`.
 `BALLOON` Cosmetics are ModelEngine models which are attached to a leash that follows you around.
 
 ```yaml
-	
   8:
     material: BARRIER
     name: "<blue>Balloon"
