@@ -17,9 +17,8 @@ You can customize the dye menu in the `dye-menu.yml` file.
 
 ## Can I change the lore when a cosmetic is applied to the player?
 
-**Yes!** To do this, you can use the `applied-item` modifier.
+**Yes!** To do this, you can use the `applied-lore` modifier.
 ```yaml
-    applied-item: # Modifiers for when the item is in the players inventory
-      lore:
+    applied-lore: # Modifiers for when the item is in the players inventory
         - "<gray>My awesome <rainbow>Colorful Hat</rainbow>!"
 ```
