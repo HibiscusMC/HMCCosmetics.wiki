@@ -1,5 +1,4 @@
-### What are tokens?
------
+## What are tokens?
 Tokens are physical items (like a coin) that can execute a command when redeemed in the tokens menu.
 
 ## Creating a token
