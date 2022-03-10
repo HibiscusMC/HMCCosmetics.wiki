@@ -14,3 +14,5 @@
 
 `/cosmetics npc apply <npc_id> <cosmetic_type> <cosmetic_id>` - (hmccosmetics.cmd.set) - Add a cosmetic to a NPC
 
+`/cosmetics wardrobe` - (hmccosmetics.cmd.wardrobe) - Open the wardrobe.
+
