@@ -70,23 +70,15 @@ The action system allows you to define different events for different click type
           - "console:give %player% gold_ingot"
 ```
 
-### Example
+### Examples
 
+Open the dye menu only when equipping the cosmetic:
 ```yaml
     action:
-      any:
-        open-menu: dye-menu
-      left:
-        sound: # Play a sound
-            name: "minecraft:block.chain.break"
-            volume: 1.0
-            pitch: 1.0
-            category: "BLOCKS"
-      right:
-            send-message: "<red>Test message"
+      equip:
+        any:
+          open-menu: dye-menu
 ```
-
-
 
 ## Other features
 
