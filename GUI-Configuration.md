@@ -2,9 +2,9 @@
 
 By default, HMCCosmetics includes one cosmetic GUI, and one extra GUI (dye-menu.yml). However, you can create as many GUIs as you need.
 
-To do this, just create a second GUI in the `menus` folder, and copy the contents from `main.yml` to that file.
+To do this, just create a second file in the `menus` folder, and copy the contents from `main.yml` to that file.
 
-You can create a button to open the next page with the `open-menu: <menu_name>` option.
+You can create a button to open the next page with the `open-menu: <menu_name>` option:
 
 ```yaml
   26:
@@ -24,11 +24,13 @@ The action system allows you to define different events for different click type
 ### Current Actions
 
 ```yaml
-        open-menu: <MENU> # Open the specified menu
+        # Open the specified menu
+        open-menu: <MENU>
 ```
 
 ```yaml
-        sound: # Play a sound
+        # Play a sound
+        sound:
             name: "minecraft:block.chain.break"
             volume: 1.0
             pitch: 1.0
@@ -36,18 +38,21 @@ The action system allows you to define different events for different click type
 ```
 
 ```yaml
-        remove-cosmetics: # Remove cosmetics currently applied to the player
+        # Remove cosmetics currently applied to the player
+        remove-cosmetics:
           - BOOTS
           - CHEST_PLATE
           - HAT
 ```
 
 ```yaml
-        send-message: "<red>My test message!" # Send a message to the player
+        # Send a message to the player
+        send-message: "<red>My test message!"
 ```
 
 ```yaml
-        send-messages: #  Send multiple messages to the player
+        #  Send multiple messages to the player
+        send-messages:
           - "<gray>Message 1"
           - "<red>Message 2"
 ```
@@ -59,7 +64,8 @@ The action system allows you to define different events for different click type
 ```
 
 ```yaml
-        send-commands: # Send multiple commands
+        # Send multiple commands, format is <sender:command>
+        send-commands:
           - "player:help"
           - "console:give %player% gold_ingot"
 ```
