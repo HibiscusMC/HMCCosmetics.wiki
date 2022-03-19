@@ -42,6 +42,28 @@ The action system allows you to define different events for different click type
           - HAT
 ```
 
+```yaml
+        send-message: "<red>My test message!" # Send a message to the player
+```
+
+```yaml
+        send-messages: #  Send multiple messages to the player
+          - "<gray>Message 1"
+          - "<red>Message 2"
+```
+
+```yaml
+        # send a command, format is <sender:command>
+        # senders can be player or console
+        send-command: "player:give %player% diamond"
+```
+
+```yaml
+        send-commands: # Send multiple commands
+          - "player:help"
+          - "console:give %player% gold_ingot"
+```
+
 ### Example
 
 ```yaml
