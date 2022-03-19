@@ -71,9 +71,9 @@ The action system allows you to define different events for different click type
 ```
 
 ```yaml
-        # set items in the specified slots in the inventory
-        # works with all actions
-        # sets items in the next inventory if open-menu is specified
+        # Set items in the specified slots in the inventory
+        # Works with all actions
+        # Sets items in the next inventory if open-menu is specified
         set-items:
           12:
             material: PAPER
@@ -99,55 +99,4 @@ Open the dye menu only when equipping the cosmetic:
       equip:
         any:
           open-menu: dye-menu
-```
-
-## Other features
-
-These are currently undocumented as I haven't had the time to do it, but you can read the comments to get an idea.
-
-```yaml
-action:
-      # when the action should be run
-      # equip = when a cosmetic is equipped
-      # remove = when a cosmetic is removed
-      # any all = default, does not need to be specified
-      equip:
-        # click type
-        any:
-          send-message: "on equip"
-      remove:
-        any:
-          send-message: "on-remove"
-      any:
-        # send a message
-        send-message: "Test first message"
-        # send a command, format is <sender:command>
-        # senders can be player or console
-        send-command: "player:give %player% diamond"
-        # list of messages
-        send-messages:
-          - "Message 1"
-          - "Message 2"
-        # list of commands
-        send-commands:
-          - "player:help"
-          - "console:give %player% gold_ingot"
-        # set items in the specified slots in the inventory
-        # works with all actions
-        # sets items in the next inventory if open-menu is specified
-        set-items:
-          12:
-            material: PAPER
-            name: "<red>Backpack"
-            lore:
-              - ""
-              - "<gray>Enabled: <#6D9DC5>%enabled%"
-              - "<gray>Allowed: <#6D9DC5>%allowed%"
-            locked-lore:
-              - "<red>You do not own this item!"
-            amount: 1
-            model-data: 4
-            type: BACKPACK
-            permission: ""
-            id: backpack
 ```
