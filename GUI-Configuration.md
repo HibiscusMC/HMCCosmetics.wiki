@@ -70,6 +70,27 @@ The action system allows you to define different events for different click type
           - "console:give %player% gold_ingot"
 ```
 
+```yaml
+        # set items in the specified slots in the inventory
+        # works with all actions
+        # sets items in the next inventory if open-menu is specified
+        set-items:
+          12:
+            material: PAPER
+            name: "<red>Backpack"
+            lore:
+              - ""
+              - "<gray>Enabled: <#6D9DC5>%enabled%"
+              - "<gray>Allowed: <#6D9DC5>%allowed%"
+            locked-lore:
+              - "<red>You do not own this item!"
+            amount: 1
+            model-data: 4
+            type: BACKPACK
+            permission: ""
+            id: backpack
+```
+
 ### Examples
 
 Open the dye menu only when equipping the cosmetic:
