@@ -1,1 +1,1 @@
-This documentation is still a work in progress. Expect some information to be missing.
+THIS WIKI IS DEPRECATED! PLEASE VISIT https://docs.hibiscusmc.com/docs/intro
