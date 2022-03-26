@@ -1,1 +1,0 @@
-DEPRECATED! PLEASE VISIT https://docs.hibiscusmc.com/docs/intro
