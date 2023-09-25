@@ -1,1 +1,1 @@
-THIS WIKI IS DEPRECATED! PLEASE VISIT https://docs.hibiscusmc.com/docs/intro
+THIS WIKI IS DEPRECATED! PLEASE VISIT https://docs.hibiscusmc.com/
